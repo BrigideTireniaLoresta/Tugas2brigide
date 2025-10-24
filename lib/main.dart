@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+
+
 void main() {
   runApp(MyApp());
 }
@@ -55,15 +57,14 @@ class ProfilePage extends StatelessWidget {
                   SizedBox(height: 20),
                   // Foto Profil
                   CircleAvatar(
-                    radius: 60,
-                    backgroundColor: Colors.white,
-                    child: CircleAvatar(
-                      radius: 55,
-                      backgroundImage: NetworkImage(
-                        'https://i.pravatar.cc/300',
-                      ),
-                    ),
-                  ),
+  radius: 60,
+  backgroundColor: Colors.white,
+  child: CircleAvatar(
+    radius: 55,
+    backgroundImage: AssetImage('assets/logo.jpg'),
+  ),
+),
+
                   SizedBox(height: 15),
                   // Nama
                   Text(
